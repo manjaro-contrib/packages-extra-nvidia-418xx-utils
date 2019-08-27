@@ -6,7 +6,7 @@
 pkgbase=nvidia-418xx-utils
 pkgname=('nvidia-418xx-utils' 'mhwd-nvidia-418xx' 'opencl-nvidia-418xx')
 pkgver=418.88
-pkgrel=1
+pkgrel=2
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
@@ -46,6 +46,7 @@ package_opencl-nvidia-418xx() {
     depends=('zlib')
     optdepends=('opencl-headers: headers necessary for OpenCL development')
     provides=("opencl-nvidia=$pkgver" 'opencl-driver')
+    conflicts=('opencl-nvidia-340xx' 'opencl-nvidia-390xx' 'opencl-nvidia-430xx' 'opencl-nvidia-435xx')
     cd "${_pkg}"
 
     # OpenCL
@@ -83,7 +84,7 @@ package_nvidia-418xx-utils() {
                 'xorg-server-devel: nvidia-xconfig'
                 'opencl-nvidia: OpenCL support')
     provides=('vulkan-driver' 'opengl-driver' 'nvidia-libgl' "nvidia-utils=$pkgver")
-    conflicts=('nvidia-libgl')
+    conflicts=('nvidia-libgl' 'nvidia-340xx-utils' 'nvidia-390xx-utils' 'nvidia-430xx-utils' 'nvidia-435xx-utils')
     replaces=('nvidia-libgl')
     install="${pkgname}.install"
 
