@@ -5,8 +5,8 @@
 
 pkgbase=nvidia-418xx-utils
 pkgname=('nvidia-418xx-utils' 'mhwd-nvidia-418xx' 'opencl-nvidia-418xx')
-pkgver=418.88
-pkgrel=2
+pkgver=418.113
+pkgrel=1
 arch=('x86_64')
 url="http://www.nvidia.com/"
 license=('custom')
@@ -18,7 +18,7 @@ sha256sums=('11176f1c070bbdbfaa01a3743ec065fe71ff867b9f72f1dce0de0339b5873bb5'
             '4dc6c12db198d673c9826e243efdcc9e747c01dba96900325e9816726c216092'
             'd8d1caa5d72c71c6430c2a0d9ce1a674787e9272ccce28b9d5898ca24e60a167'
             'b28bc06789554718e68e7b011bfa50f8813fee6ed0fb5606f11d897c9672b7d7')
-sha256sums_x86_64=('5eb7051c1136cf2caa54c53ac8ac64a2ba4fd2eea70e949fe8932af0cce9be02')
+sha256sums_x86_64=('feb01ca86fa65c01356769f75b744c219224c223ac114c7f0c88ef1531cb9db4')
 
 [[ "$CARCH" = "x86_64" ]] && _pkg="NVIDIA-Linux-x86_64-${pkgver}-no-compat32"
 
